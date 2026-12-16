@@ -73,7 +73,8 @@ Keep only what you really use, then remove the comment markers.
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/github-snake.svg" />
   <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/snake-light.svg" width="100%" alt="Snake eating my contribution graph" />
 </picture>
 
@@ -111,8 +112,7 @@ Keep only what you really use, then remove the comment markers.
 
 Have an interesting project, idea or technology to discuss?
 
-[![Website](https://img.shields.io/badge/Website-cmourgue.fr-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cmourgue.fr)
-[![GitHub](https://img.shields.io/badge/GitHub-CM--exe-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CM-exe)
+[![Contact](https://img.shields.io/badge/Contact-cmourgue.fr-2563EB?style=for-the-badge&logo=gmail&logoColor=white)](https://cmourgue.fr/contact)
 
 <br>
 
