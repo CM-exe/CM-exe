@@ -1,129 +1,127 @@
 <div align="center">
 
-# CM-exe
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/header-dark.svg" />
+  <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/header-light.svg" width="100%" alt="CM-exe: I build systems, not just code. CS Engineering, AI, Automation." />
+</picture>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Developer+%7C+Systems+Builder;Full-Stack+%E2%80%A2+AI+%E2%80%A2+Automation;Based+in+France+%F0%9F%87%AB%F0%9F%87%B7" alt="Typing SVG" />
-
-<br>
-
-<img src="https://img.shields.io/badge/CS%20engineer-apprentice-58A6FF?style=flat&labelColor=161B22" />
-<img src="https://img.shields.io/badge/location-France-7EE787?style=flat&labelColor=161B22" />
-<img src="https://img.shields.io/badge/curious%20about-new%20tech-BC8CFF?style=flat&labelColor=161B22" />
+[![Website](https://img.shields.io/badge/Website-cmourgue.fr-0969da?style=for-the-badge)](https://cmourgue.fr)
+[![Tech stack](https://img.shields.io/badge/Tech_stack-see_all-8250df?style=for-the-badge)](https://cmourgue.fr/about?tab=bonus_technos)
+[![GitHub](https://img.shields.io/badge/GitHub-CM--exe-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CM-exe)
 
 </div>
 
-<br>
+## 👋 About
 
-## About
+<table>
+<tr>
+<td width="62%" valign="middle">
 
-Computer Science Engineering student, currently on an apprenticeship — I build systems, not just code.
+**Computer Science Engineering apprentice**, based in France 🇫🇷
 
-- 🎓 CS engineering apprentice, learning on the job
-- 🧭 Always curious about new technologies and tools
-- 🏃 Into sports and getting outdoors / nature
+- 🎓 Learning on the job through my apprenticeship
 - 🧩 Tinkering with side projects and automation
-- 📍 Based in France
+- 🧭 Always curious about new technologies and tools
+- 🏃 Into sports and getting outdoors
 
-<br>
+</td>
+<td width="38%" align="center" valign="middle">
 
-## Stack
+<img src="assets/png_rugby_code.gif" width="100%" alt="Cartoon rugby player writing code" />
+
+</td>
+</tr>
+</table>
+
+## 🚀 Featured project
+
+### [patou](https://github.com/CM-exe/patou) &nbsp;![Rust](https://img.shields.io/badge/Rust-b7410e?style=flat-square&logo=rust&logoColor=white) ![License](https://img.shields.io/badge/License-MIT-1a7f37?style=flat-square)
+
+A lightweight, Node-free Git tool that keeps a team on the same commit rules.
+
+- Rules live in the repository and are versioned with the code
+- Runs checks automatically through Git hooks
+- Ships as a standalone, cross-platform executable
+
+**[Repository](https://github.com/CM-exe/patou)** &nbsp;·&nbsp; **[Documentation](https://cm-exe.github.io/patou)**
+
+<!--
+## 🛠️ Toolbox
+Keep only what you really use, then remove the comment markers.
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=rust,python,ts,docker,linux,git,githubactions&theme=dark" alt="Toolbox" />
+</p>
+-->
+
+## 📊 Activity
 
 <div align="center">
 
-**See my full stack →** [cmourgue.fr/about?tab=bonus_technos](https://cmourgue.fr/about?tab=bonus_technos)
-
-</div>
-
-<br>
-
-## GitHub Stats
-
-<div align="center">
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=CM-exe&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=CM-exe&show_icons=true&theme=default&hide_border=true&bg_color=00000000" />
-  <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=CM-exe&show_icons=true&theme=tokyonight&hide_border=true" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/stats-dark.svg" />
+  <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/stats-light.svg" width="49%" alt="GitHub stats" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/languages-dark.svg" />
+  <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/languages-light.svg" width="49%" alt="Top languages" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=CM-exe&theme=tokyonight&hide_border=true&background=00000000" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=CM-exe&theme=default&hide_border=true" />
-  <img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=CM-exe&theme=tokyonight&hide_border=true" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/activity-dark.svg" />
+  <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/activity-light.svg" width="100%" alt="Contributions over the last 31 days" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=CM-exe&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=CM-exe&layout=compact&theme=default&hide_border=true" />
-  <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CM-exe&layout=compact&theme=tokyonight&hide_border=true" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/snake-light.svg" width="100%" alt="Snake eating my contribution graph" />
 </picture>
 
 </div>
 
 <details>
-<summary>Activity graph</summary>
-
-<div align="center">
+<summary>🧊 3D contributions</summary>
+<br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=CM-exe&theme=react-dark&hide_border=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=CM-exe&theme=github-light&hide_border=true" />
-  <img alt="Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=CM-exe&theme=react-dark" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/3d-dark.svg" />
+  <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/3d-light.svg" width="100%" alt="3D contribution graph" />
 </picture>
-
-</div>
 
 </details>
 
 <details>
-<summary>Trophies</summary>
+<summary>🕹️ Pac-Man mode</summary>
+<br>
 
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=CM-exe&theme=tokyonight&no-frame=true&row=1&column=7" alt="GitHub Trophies" />
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/pacman-dark.svg" />
+  <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/pacman-light.svg" width="100%" alt="Pac-Man eating my contribution graph" />
+</picture>
 
 </details>
 
+<br>
+
+---
+
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=CM-exe&style=flat&color=58A6FF&label=profile+views" alt="Profile views" />
+### Let's connect
 
-</div>
+Have an interesting project, idea or technology to discuss?
+
+[![Website](https://img.shields.io/badge/Website-cmourgue.fr-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cmourgue.fr)
+[![GitHub](https://img.shields.io/badge/GitHub-CM--exe-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CM-exe)
 
 <br>
 
-## Contribution Snake
+*I build systems, not just code.*
 
-<div align="center">
+<sub>Built with curiosity · Based in France 🇫🇷</sub>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/github-snake.svg" />
-  <img alt="snake animation" src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/github-snake.svg" />
-</picture>
+<br><br>
 
-</div>
-
-<br>
-
-## Pac-Man Grid
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/pacman-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/pacman.svg" />
-  <img alt="pacman animation" src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/pacman.svg" />
-</picture>
-
-</div>
-
-<br>
-
-<div align="center">
-
-*"I build systems, not just code."*
+<img src="https://komarev.com/ghpvc/?username=CM-exe&style=flat&color=2563EB&label=profile+views" alt="Profile views" />
 
 </div>
