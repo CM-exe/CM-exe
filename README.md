@@ -7,11 +7,15 @@
   </picture>
 </a>
 
+<br>
+
 [![Website](https://readme-banners.cmourgue.fr/api/render?token=_JVvtWG5uR9r1k4ViVrhtbcW1hZ5JxfOIGNU8L-qBEYg0sUGcbricoy4QNtb6uOUHZvgo8QywCUhQmOJEWjMmdPYhd5qBYKOjrWSsrJ2QjU5prnH8ik&theme=auto)](https://cmourgue.fr)
 [![Tech stack](https://readme-banners.cmourgue.fr/api/render?token=iSbELUgX4nVaHCQ21hszw7Dpnnis-bGSzZj2KrDXC8A2sqh6WG6URen84TM1oOixDtKkTacCK2PKYzP_aqxTyfhML6fitX8y-JVxXHvTYvw4ZxFFkg&theme=auto)](https://cmourgue.fr/about?tab=bonus_technos)
 [![GitHub](https://readme-banners.cmourgue.fr/api/render?token=69gtWheHw4HjMn7vGNBey7YhOm9Ezk8uRiZvCEj0_jGQe5-UCZka57ttTKIR5pJLKpDE9iu7u4lPJO0p1irvdylW_N5wkJLEKFhsLHCus-zDe_9196EmIkIuvjY4N1EWWFc&theme=auto)](https://github.com/CM-exe)
 
 </div>
+
+<br>
 
 <a id="about" href="#about">
   <picture>
@@ -24,6 +28,8 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://readme-banners.cmourgue.fr/api/render?token=4vmmnbo8Ud2xKyQ8fabI9zQebUpd7nyrKWWiKfG-OVLBJRXgGLHGof_AQGKyzBmi_g5K4rqWmx4vWajbim3UuOIWpDdM39pxIAgXafOjqZk7TShoLFHlVinA4uVvVD1y0uOUOGvLfEiZvPw6QBg71Jto3ixfZSnKSmLqpkVh4jlOfb4b8XGyK-kza9lrm354QNsBkj6i-GN7IlUozsSmKulksagv4xHYwszSxB5MnGuso4fDIQV31C43AN5wF0-NYRFAKF45n6b9AmncaBlfwGf07d2R2Y2xhANBmFCTLOLrSb75T74hbLFI2RXCi5PQ9L0u0zr9ebFQlmsVQY74BDWDENyEgAxOCwuqTs3ejyWlLQCf-XZzP4oM_APYSkLmTUsRS-3qBjmYLd6kY2q_ipIyCKHkrwrlC5PX5wRLqTkxCKJqvKn0Ew0eCINk-dySosEOLxsdkRWbcwNdrIrK3_OPTPCLEXezao1l1-qIv5niqh5pGH3ztQXcK5sILkMCIeaKmkY3GxRDcXuZW6vPPo4TOLAZBXo_LtjnfV7wZ3HWofjZM88aZHXOYoUzv-b4waGPU0pVF3Jf7HsnxapMwIufm2o_NAPBNYza4IhQxNJROdtj2tgPmYd2d0rdVjwMpkgJmwhGZq-5yair6UO6objbQtCpVIUm0O1VMJIUVargaCU&theme=dark" />
   <img src="https://readme-banners.cmourgue.fr/api/render?token=4vmmnbo8Ud2xKyQ8fabI9zQebUpd7nyrKWWiKfG-OVLBJRXgGLHGof_AQGKyzBmi_g5K4rqWmx4vWajbim3UuOIWpDdM39pxIAgXafOjqZk7TShoLFHlVinA4uVvVD1y0uOUOGvLfEiZvPw6QBg71Jto3ixfZSnKSmLqpkVh4jlOfb4b8XGyK-kza9lrm354QNsBkj6i-GN7IlUozsSmKulksagv4xHYwszSxB5MnGuso4fDIQV31C43AN5wF0-NYRFAKF45n6b9AmncaBlfwGf07d2R2Y2xhANBmFCTLOLrSb75T74hbLFI2RXCi5PQ9L0u0zr9ebFQlmsVQY74BDWDENyEgAxOCwuqTs3ejyWlLQCf-XZzP4oM_APYSkLmTUsRS-3qBjmYLd6kY2q_ipIyCKHkrwrlC5PX5wRLqTkxCKJqvKn0Ew0eCINk-dySosEOLxsdkRWbcwNdrIrK3_OPTPCLEXezao1l1-qIv5niqh5pGH3ztQXcK5sILkMCIeaKmkY3GxRDcXuZW6vPPo4TOLAZBXo_LtjnfV7wZ3HWofjZM88aZHXOYoUzv-b4waGPU0pVF3Jf7HsnxapMwIufm2o_NAPBNYza4IhQxNJROdtj2tgPmYd2d0rdVjwMpkgJmwhGZq-5yair6UO6objbQtCpVIUm0O1VMJIUVargaCU&theme=light" alt="layout" />
 </picture>
+
+<br>
 
 <a id="featured-projects" href="#featured-projects">
   <picture>
@@ -50,6 +56,8 @@ A lightweight, Node-free Git tool that keeps a team on the same commit rules.
 
 **[Repository](https://github.com/CM-exe/patou)** &nbsp;·&nbsp; **[Documentation](https://cm-exe.github.io/patou)**
 
+<br>
+
 <a id="toolbox" href="#toolbox">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-banners.cmourgue.fr/api/render?token=L_Yjzb7DsdNVDj6_ve9xR4veZ6CvhLFlfSdGLk2jNJMrLz6XpiM18EZ3TboTVvnIdVOSfIJv5TBCvytpMM1Xz0P1JtxVHT8B&theme=dark" />
@@ -60,6 +68,8 @@ A lightweight, Node-free Git tool that keeps a team on the same commit rules.
 <p align="center">
   <img src="https://skillicons.dev/icons?i=rust,python,ts,docker,linux,git,githubactions&theme=dark" alt="Toolbox" />
 </p>
+
+<br>
 
 <a id="activity" href="#activity">
   <picture>
@@ -123,6 +133,8 @@ A lightweight, Node-free Git tool that keeps a team on the same commit rules.
 
 ---
 
+<br>
+
 <div align="center">
 
 <a id="lets-connect" href="#lets-connect">
@@ -134,7 +146,7 @@ A lightweight, Node-free Git tool that keeps a team on the same commit rules.
 
 Have an interesting project, idea or technology to discuss?
 
-[![Contact](https://img.shields.io/badge/Contact-cmourgue.fr-2563EB?style=for-the-badge&logo=gmail&logoColor=white)](https://cmourgue.fr/contact)
+[![Contact](https://readme-banners.cmourgue.fr/api/render?token=-0TwxsG9KZdwkc7s1PnrFzKAEZD_4SsIAHOKODU16pOJpo7sm6eD65J58MG_D7QtbOXr8mymr0tZJ6Ek_mU-0b8rK9f2yIWpVg2RtDiIXeXjLOeOnvc&theme=auto)](https://cmourgue.fr/contact)
 
 <br>
 
