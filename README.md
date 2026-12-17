@@ -58,6 +58,9 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-banners.cmourgue.fr/api/render?token=WTDKo9EyzU3LzsoQCkU1BeYxvwe-D5Z9MoX-eZe2lg-s0qtXQM-Bpr1U9-N18pBPAn4MSezADnI875NAMzbTEwh3X0zY7MWEk0L3hI-Sj7UEEccCtP3UeUNjv_d1XP94TM5f_lK0Tqeky4w3OfsPH1lThUQWObbqQUVt66OJ2tuxogxifTDAY8OxXz_8VevYstA0cut3IXyecMxdI4fReCmGaUlPo2W4taL1SW3Ltk1ixeavpUvMFDk2Dw1N6_GllA&theme=dark" />
     <img src="https://readme-banners.cmourgue.fr/api/render?token=WTDKo9EyzU3LzsoQCkU1BeYxvwe-D5Z9MoX-eZe2lg-s0qtXQM-Bpr1U9-N18pBPAn4MSezADnI875NAMzbTEwh3X0zY7MWEk0L3hI-Sj7UEEccCtP3UeUNjv_d1XP94TM5f_lK0Tqeky4w3OfsPH1lThUQWObbqQUVt66OJ2tuxogxifTDAY8OxXz_8VevYstA0cut3IXyecMxdI4fReCmGaUlPo2W4taL1SW3Ltk1ixeavpUvMFDk2Dw1N6_GllA&theme=light" width="50%" alt="tools" />
   </picture>
+
+  [![badge-stack](https://readme-banners.cmourgue.fr/api/render?token=TEeygDele-UY-uUDwpFJEt1VLtwCQ___jVWrataordW4T38oGTbDtWDEmHOcXbspOYytoPbqOy2mYOBvJWP5jtRC5XB0e8O0mNg29iqfdZQb8SLXgFOmMZm_noN01mRbWVJ5wK_7invePqylV9bZGCLqxb4SPBOTEAkVuavrws8&theme=auto)](https://cmourgue.fr/about?tab=bonus_technos)
+
 </div>
 
 <a id="activity" href="#activity">
