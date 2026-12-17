@@ -2,6 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/header-light.svg" />
   <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/header-light.svg" width="100%" alt="CM-exe: I build systems, not just code. CS Engineering, AI, Automation." />
 </picture>
 
@@ -27,7 +28,7 @@
 </td>
 <td width="38%" align="center" valign="middle">
 
-<img src="assets/png_rugby_code.gif" width="100%" alt="Cartoon rugby player writing code" />
+<img src="assets/multiclem.gif" width="100%" alt="Different version of my profile picture" />
 
 </td>
 </tr>
@@ -45,14 +46,11 @@ A lightweight, Node-free Git tool that keeps a team on the same commit rules.
 
 **[Repository](https://github.com/CM-exe/patou)** &nbsp;·&nbsp; **[Documentation](https://cm-exe.github.io/patou)**
 
-<!--
 ## 🛠️ Toolbox
-Keep only what you really use, then remove the comment markers.
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=rust,python,ts,docker,linux,git,githubactions&theme=dark" alt="Toolbox" />
 </p>
--->
 
 ## 📊 Activity
 
@@ -60,21 +58,24 @@ Keep only what you really use, then remove the comment markers.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/stats-light.svg" />
   <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/stats-light.svg" width="49%" alt="GitHub stats" />
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/languages-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/languages-light.svg" />
   <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/languages-light.svg" width="49%" alt="Top languages" />
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/activity-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/activity-light.svg" />
   <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/activity-light.svg" width="100%" alt="Contributions over the last 31 days" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/snake-light.svg" />
   <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/snake-light.svg" width="100%" alt="Snake eating my contribution graph" />
 </picture>
 
@@ -86,6 +87,7 @@ Keep only what you really use, then remove the comment markers.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/3d-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/3d-light.svg" />
   <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/3d-light.svg" width="100%" alt="3D contribution graph" />
 </picture>
 
@@ -97,6 +99,7 @@ Keep only what you really use, then remove the comment markers.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/pacman-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/pacman-light.svg" />
   <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/pacman-light.svg" width="100%" alt="Pac-Man eating my contribution graph" />
 </picture>
 
