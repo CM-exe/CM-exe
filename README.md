@@ -1,10 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/header-light.svg" />
-  <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/header-light.svg" width="100%" alt="CM-exe: I build systems, not just code. CS Engineering, AI, Automation." />
-</picture>
+<a id="header">
+  <picture> 
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/header-light.svg" />
+    <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/header-light.svg" width="100%" alt="CM-exe: I build systems, not just code. CS Engineering, AI, Automation." />
+  </picture>
+</a>
 
 [![Website](https://img.shields.io/badge/Website-cmourgue.fr-0969da?style=for-the-badge)](https://cmourgue.fr)
 [![Tech stack](https://img.shields.io/badge/Tech_stack-see_all-8250df?style=for-the-badge)](https://cmourgue.fr/about?tab=bonus_technos)
@@ -12,7 +14,13 @@
 
 </div>
 
-## <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-about-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-about-light.svg" /> <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-about-light.svg" width="100%" alt="About" /> </picture>
+<a id="about">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-about-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-about-light.svg" />
+    <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-about-light.svg" width="100%" alt="About" />
+  </picture>
+</a>
 
 <table>
 <tr>
@@ -38,7 +46,13 @@
 </tr>
 </table>
 
-## <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-project-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-project-light.svg" /> <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-project-light.svg" width="100%" alt="Featured projects" /> </picture>
+<a id="featured-projects">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-project-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-project-light.svg" />
+    <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-project-light.svg" width="100%" alt="Featured projects" />
+  </picture>
+</a>
 
 <div align="center">
 
@@ -58,13 +72,25 @@ A lightweight, Node-free Git tool that keeps a team on the same commit rules.
 
 **[Repository](https://github.com/CM-exe/patou)** &nbsp;·&nbsp; **[Documentation](https://cm-exe.github.io/patou)**
 
-## <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-toolbox-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-toolbox-light.svg" /> <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-toolbox-light.svg" width="100%" alt="Toolbox" /> </picture>
+<a id="toolbox">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-toolbox-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-toolbox-light.svg" />
+    <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-toolbox-light.svg" width="100%" alt="Toolbox" />
+  </picture>
+</a>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=rust,python,ts,docker,linux,git,githubactions&theme=dark" alt="Toolbox" />
 </p>
 
-## <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-activity-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-activity-light.svg" /> <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-activity-light.svg" width="100%" alt="Activity" /> </picture>
+<a id="activity">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-activity-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-activity-light.svg" />
+    <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-activity-light.svg" width="100%" alt="Activity" />
+  </picture>
+</a>
 
 <div align="center">
 
@@ -123,7 +149,13 @@ A lightweight, Node-free Git tool that keeps a team on the same commit rules.
 
 <div align="center">
 
-## <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-connect-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-connect-light.svg" /> <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-connect-light.svg" width="100%" alt="Let's connect" /> </picture>
+<a id="lets-connect">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-connect-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-connect-light.svg" />
+    <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-connect-light.svg" width="100%" alt="Let's connect" />
+  </picture>
+</a>
 
 Have an interesting project, idea or technology to discuss?
 
