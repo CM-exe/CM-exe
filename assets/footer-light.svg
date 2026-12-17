@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-label="I build systems, not just code. Built with curiosity, based in France.">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.tw{animation:t 4s ease-in-out infinite}@keyframes t{50%{opacity:.15}}@media (prefers-reduced-motion:reduce){.tw{animation:none}}</style>
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6f8fa"/><stop offset="1" stop-color="#ddf4ff"/></linearGradient><clipPath id="c"><rect x="1" y="1" width="1198" height="218" rx="18"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="1200" height="220" fill="url(#s)"/>
+<path d="M0 190 L140 108 L250 175 L390 122 L520 188 L700 130 L830 180 L990 100 L1110 165 L1200 125 V220 H0Z" fill="#b6d4f0"/>
+<path d="M0 205 L110 160 L250 205 L450 150 L610 210 L810 162 L960 205 L1090 150 L1200 188 V220 H0Z" fill="#7fb0dc"/>
+<path d="M0 204 Q200 168 420 202 T820 198 T1200 188 V220 H0Z" fill="#1E5787"/>
+<g transform="translate(52 200) scale(0.9)" fill="#17466b"><path d="M0 -62 L18 -30 H9 L24 -6 H-24 L-9 -30 H-18 Z"/><rect x="-3" y="-7" width="6" height="12"/></g><g transform="translate(82 206) scale(0.62)" fill="#17466b"><path d="M0 -62 L18 -30 H9 L24 -6 H-24 L-9 -30 H-18 Z"/><rect x="-3" y="-7" width="6" height="12"/></g><g transform="translate(1118 196) scale(1)" fill="#17466b"><path d="M0 -62 L18 -30 H9 L24 -6 H-24 L-9 -30 H-18 Z"/><rect x="-3" y="-7" width="6" height="12"/></g><g transform="translate(1150 208) scale(0.68)" fill="#17466b"><path d="M0 -62 L18 -30 H9 L24 -6 H-24 L-9 -30 H-18 Z"/><rect x="-3" y="-7" width="6" height="12"/></g></g>
+<text x="600" y="62" text-anchor="middle" font-size="30" font-weight="700" fill="#1f2328">I build systems, not just code.</text>
+<text x="600" y="92" text-anchor="middle" font-size="18" fill="#59636e">Built with curiosity · Based in France</text>
+<rect x="1" y="1" width="1198" height="218" rx="18" fill="none" stroke="#d0d7de" stroke-width="2"/>
+</svg>

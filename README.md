@@ -12,7 +12,7 @@
 
 </div>
 
-## <img src="https://capsule-render.vercel.app/api?type=rect&height=32&color=0%3A1E5787%2C30%3A0896E5%2C50%3A58A6FF%2C70%3A0896E5%2C100%3A1E5787&section=header&reversal=false&text=%F0%9F%91%8B+About&textBg=false&fontColor=FFFFFF&fontSize=18&fontAlign=48&fontAlignY=58&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60" alt="👋 About" width="100%" />
+## <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-about-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-about-light.svg" /> <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-about-light.svg" width="100%" alt="About" /> </picture>
 
 <table>
 <tr>
@@ -28,13 +28,17 @@
 </td>
 <td width="38%" align="center" valign="middle">
 
-<img src="assets/multiclem.gif" width="100%" alt="Different version of my profile picture" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/about-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/about-light.svg" />
+  <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/about-light.svg" width="100%" alt="About Image" />
+</picture>
 
 </td>
 </tr>
 </table>
 
-## <img src="https://capsule-render.vercel.app/api?type=rect&height=32&color=0%3A1E5787%2C30%3A0896E5%2C50%3A58A6FF%2C70%3A0896E5%2C100%3A1E5787&section=header&reversal=false&text=%F0%9F%9A%80+Featured+project&textBg=false&fontColor=FFFFFF&fontSize=18&fontAlign=50&fontAlignY=58&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60" alt="🚀 Featured project" width="100%" />
+## <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-project-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-project-light.svg" /> <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-project-light.svg" width="100%" alt="Featured projects" /> </picture>
 
 <div align="center">
 
@@ -54,13 +58,13 @@ A lightweight, Node-free Git tool that keeps a team on the same commit rules.
 
 **[Repository](https://github.com/CM-exe/patou)** &nbsp;·&nbsp; **[Documentation](https://cm-exe.github.io/patou)**
 
-## <img src="https://capsule-render.vercel.app/api?type=rect&height=32&color=0%3A1E5787%2C30%3A0896E5%2C50%3A58A6FF%2C70%3A0896E5%2C100%3A1E5787&section=header&reversal=false&text=%F0%9F%9B%A0%EF%B8%8F+Toolbox&textBg=false&fontColor=FFFFFF&fontSize=18&fontAlign=49&fontAlignY=58&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60" alt="🛠️ Toolbox" width="100%" />
+## <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-toolbox-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-toolbox-light.svg" /> <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-toolbox-light.svg" width="100%" alt="Toolbox" /> </picture>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=rust,python,ts,docker,linux,git,githubactions&theme=dark" alt="Toolbox" />
 </p>
 
-## <img src="https://capsule-render.vercel.app/api?type=rect&height=32&color=0%3A1E5787%2C30%3A0896E5%2C50%3A58A6FF%2C70%3A0896E5%2C100%3A1E5787&section=header&reversal=false&text=%F0%9F%93%8A+Activity&textBg=false&fontColor=FFFFFF&fontSize=18&fontAlign=49&fontAlignY=58&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60" alt="📊 Activity" width="100%" />
+## <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-activity-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-activity-light.svg" /> <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-activity-light.svg" width="100%" alt="Activity" /> </picture>
 
 <div align="center">
 
@@ -119,7 +123,7 @@ A lightweight, Node-free Git tool that keeps a team on the same commit rules.
 
 <div align="center">
 
-### Let's connect
+## <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-connect-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-connect-light.svg" /> <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-connect-light.svg" width="100%" alt="Let's connect" /> </picture>
 
 Have an interesting project, idea or technology to discuss?
 
@@ -127,9 +131,11 @@ Have an interesting project, idea or technology to discuss?
 
 <br>
 
-*I build systems, not just code.*
-
-<sub>Built with curiosity · Based in France 🇫🇷</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/footer-light.svg" />
+  <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/footer-light.svg" width="100%" alt="I build systems, not just code. Built with curiosity · Based in France 🇫🇷" />
+</picture>
 
 <br><br>
 
