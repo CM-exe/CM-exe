@@ -12,7 +12,7 @@
 
 </div>
 
-## 👋 About
+## <img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0%3A1E5787%2C25%3A0896E5%2C50%3A58A6FF%2C75%3A0896E5%2C100%3A1E5787&section=header&reversal=false&text=%F0%9F%91%8B+About&textBg=false&fontColor=FFFFFF&fontSize=56&fontAlign=48&fontAlignY=55&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60" alt="👋 About" />
 
 <table>
 <tr>
@@ -36,7 +36,15 @@
 
 ## 🚀 Featured project
 
-### [patou](https://github.com/CM-exe/patou) &nbsp;![Rust](https://img.shields.io/badge/Rust-b7410e?style=flat-square&logo=rust&logoColor=white) ![License](https://img.shields.io/badge/License-MIT-1a7f37?style=flat-square)
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/CM-exe/patou/main/assets/logo-patou.png" width="160" alt="patou logo" />
+
+### [patou](https://github.com/CM-exe/patou)
+
+![Rust](https://img.shields.io/badge/Rust-b7410e?style=flat-square&logo=rust&logoColor=white) ![License](https://img.shields.io/badge/License-MIT-1a7f37?style=flat-square)
+
+</div>
 
 A lightweight, Node-free Git tool that keeps a team on the same commit rules.
 
