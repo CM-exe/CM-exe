@@ -1,6 +1,6 @@
 <div align="center">
 
-<a id="header">
+<a id="header" href="#header">
   <picture> 
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/header-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/header-light.svg" />
@@ -14,7 +14,7 @@
 
 </div>
 
-<a id="about">
+<a id="about" href="#about">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-about-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-about-light.svg" />
@@ -46,7 +46,7 @@
 </tr>
 </table>
 
-<a id="featured-projects">
+<a id="featured-projects" href="#featured-projects">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-project-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-project-light.svg" />
@@ -72,7 +72,7 @@ A lightweight, Node-free Git tool that keeps a team on the same commit rules.
 
 **[Repository](https://github.com/CM-exe/patou)** &nbsp;·&nbsp; **[Documentation](https://cm-exe.github.io/patou)**
 
-<a id="toolbox">
+<a id="toolbox" href="#toolbox">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-toolbox-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-toolbox-light.svg" />
@@ -84,7 +84,7 @@ A lightweight, Node-free Git tool that keeps a team on the same commit rules.
   <img src="https://skillicons.dev/icons?i=rust,python,ts,docker,linux,git,githubactions&theme=dark" alt="Toolbox" />
 </p>
 
-<a id="activity">
+<a id="activity" href="#activity">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-activity-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-activity-light.svg" />
@@ -149,7 +149,7 @@ A lightweight, Node-free Git tool that keeps a team on the same commit rules.
 
 <div align="center">
 
-<a id="lets-connect">
+<a id="lets-connect" href="#lets-connect">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-connect-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-connect-light.svg" />
