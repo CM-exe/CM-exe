@@ -7,49 +7,28 @@
   </picture>
 </a>
 
-[![Website](https://readme-banners.cmourgue.fr/api/render?token=tscnrOTOstA7Eoncy_T70Lr0tksEAy5o_GXGpAADLqerquhUDwBDQYv3mLT3rZcDWbi3v0hf-Fm_QB-aTJQv3yDobQnNNNpPfJKjFIsNH2DllHiBzYw&theme=auto)](https://cmourgue.fr)
+[![Website](https://readme-banners.cmourgue.fr/api/render?token=_JVvtWG5uR9r1k4ViVrhtbcW1hZ5JxfOIGNU8L-qBEYg0sUGcbricoy4QNtb6uOUHZvgo8QywCUhQmOJEWjMmdPYhd5qBYKOjrWSsrJ2QjU5prnH8ik&theme=auto)](https://cmourgue.fr)
 [![Tech stack](https://readme-banners.cmourgue.fr/api/render?token=iSbELUgX4nVaHCQ21hszw7Dpnnis-bGSzZj2KrDXC8A2sqh6WG6URen84TM1oOixDtKkTacCK2PKYzP_aqxTyfhML6fitX8y-JVxXHvTYvw4ZxFFkg&theme=auto)](https://cmourgue.fr/about?tab=bonus_technos)
-[![GitHub](https://img.shields.io/badge/GitHub-CM--exe-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CM-exe)
+[![GitHub](https://readme-banners.cmourgue.fr/api/render?token=69gtWheHw4HjMn7vGNBey7YhOm9Ezk8uRiZvCEj0_jGQe5-UCZka57ttTKIR5pJLKpDE9iu7u4lPJO0p1irvdylW_N5wkJLEKFhsLHCus-zDe_9196EmIkIuvjY4N1EWWFc&theme=auto)](https://github.com/CM-exe)
 
 </div>
 
 <a id="about" href="#about">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-about-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-about-light.svg" />
-    <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-about-light.svg" width="100%" alt="About" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-banners.cmourgue.fr/api/render?token=lJKmp_JuKJGvnpzcK7N2aW5PDV_o088yC8wcLQcJOIABTxEL-xd3YQ&theme=dark" />
+    <img src="https://readme-banners.cmourgue.fr/api/render?token=lJKmp_JuKJGvnpzcK7N2aW5PDV_o088yC8wcLQcJOIABTxEL-xd3YQ&theme=light" width="100%" alt="about" />
   </picture>
 </a>
 
-<table>
-<tr>
-<td width="62%" valign="middle">
-
-**Computer Science Engineering apprentice**, based in France 🇫🇷
-
-- 🎓 Learning on the job through my apprenticeship
-- 🧩 Tinkering with side projects and automation
-- 🧭 Always curious about new technologies and tools
-- 🏃 Into sports and getting outdoors
-
-</td>
-<td width="38%" align="center" valign="middle">
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/about-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/about-light.svg" />
-  <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/about-light.svg" width="100%" alt="About Image" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-banners.cmourgue.fr/api/render?token=4vmmnbo8Ud2xKyQ8fabI9zQebUpd7nyrKWWiKfG-OVLBJRXgGLHGof_AQGKyzBmi_g5K4rqWmx4vWajbim3UuOIWpDdM39pxIAgXafOjqZk7TShoLFHlVinA4uVvVD1y0uOUOGvLfEiZvPw6QBg71Jto3ixfZSnKSmLqpkVh4jlOfb4b8XGyK-kza9lrm354QNsBkj6i-GN7IlUozsSmKulksagv4xHYwszSxB5MnGuso4fDIQV31C43AN5wF0-NYRFAKF45n6b9AmncaBlfwGf07d2R2Y2xhANBmFCTLOLrSb75T74hbLFI2RXCi5PQ9L0u0zr9ebFQlmsVQY74BDWDENyEgAxOCwuqTs3ejyWlLQCf-XZzP4oM_APYSkLmTUsRS-3qBjmYLd6kY2q_ipIyCKHkrwrlC5PX5wRLqTkxCKJqvKn0Ew0eCINk-dySosEOLxsdkRWbcwNdrIrK3_OPTPCLEXezao1l1-qIv5niqh5pGH3ztQXcK5sILkMCIeaKmkY3GxRDcXuZW6vPPo4TOLAZBXo_LtjnfV7wZ3HWofjZM88aZHXOYoUzv-b4waGPU0pVF3Jf7HsnxapMwIufm2o_NAPBNYza4IhQxNJROdtj2tgPmYd2d0rdVjwMpkgJmwhGZq-5yair6UO6objbQtCpVIUm0O1VMJIUVargaCU&theme=dark" />
+  <img src="https://readme-banners.cmourgue.fr/api/render?token=4vmmnbo8Ud2xKyQ8fabI9zQebUpd7nyrKWWiKfG-OVLBJRXgGLHGof_AQGKyzBmi_g5K4rqWmx4vWajbim3UuOIWpDdM39pxIAgXafOjqZk7TShoLFHlVinA4uVvVD1y0uOUOGvLfEiZvPw6QBg71Jto3ixfZSnKSmLqpkVh4jlOfb4b8XGyK-kza9lrm354QNsBkj6i-GN7IlUozsSmKulksagv4xHYwszSxB5MnGuso4fDIQV31C43AN5wF0-NYRFAKF45n6b9AmncaBlfwGf07d2R2Y2xhANBmFCTLOLrSb75T74hbLFI2RXCi5PQ9L0u0zr9ebFQlmsVQY74BDWDENyEgAxOCwuqTs3ejyWlLQCf-XZzP4oM_APYSkLmTUsRS-3qBjmYLd6kY2q_ipIyCKHkrwrlC5PX5wRLqTkxCKJqvKn0Ew0eCINk-dySosEOLxsdkRWbcwNdrIrK3_OPTPCLEXezao1l1-qIv5niqh5pGH3ztQXcK5sILkMCIeaKmkY3GxRDcXuZW6vPPo4TOLAZBXo_LtjnfV7wZ3HWofjZM88aZHXOYoUzv-b4waGPU0pVF3Jf7HsnxapMwIufm2o_NAPBNYza4IhQxNJROdtj2tgPmYd2d0rdVjwMpkgJmwhGZq-5yair6UO6objbQtCpVIUm0O1VMJIUVargaCU&theme=light" alt="layout" />
 </picture>
-
-</td>
-</tr>
-</table>
 
 <a id="featured-projects" href="#featured-projects">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-project-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-project-light.svg" />
-    <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-project-light.svg" width="100%" alt="Featured projects" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-banners.cmourgue.fr/api/render?token=GvNPSGguDSjc_XvfL7n2oxPdQTLw8jabRQc5QWvHI0AZ5UAFAiAMRnz92KRo_3xtY0bQ155dgg2AEGILjwRodNGPwIRe3yuUpYl7Q3pOx3YjTbQ&theme=dark" />
+    <img src="https://readme-banners.cmourgue.fr/api/render?token=GvNPSGguDSjc_XvfL7n2oxPdQTLw8jabRQc5QWvHI0AZ5UAFAiAMRnz92KRo_3xtY0bQ155dgg2AEGILjwRodNGPwIRe3yuUpYl7Q3pOx3YjTbQ&theme=light" width="100%" alt="featured-projects" />
   </picture>
 </a>
 
@@ -73,9 +52,8 @@ A lightweight, Node-free Git tool that keeps a team on the same commit rules.
 
 <a id="toolbox" href="#toolbox">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-toolbox-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-toolbox-light.svg" />
-    <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-toolbox-light.svg" width="100%" alt="Toolbox" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-banners.cmourgue.fr/api/render?token=L_Yjzb7DsdNVDj6_ve9xR4veZ6CvhLFlfSdGLk2jNJMrLz6XpiM18EZ3TboTVvnIdVOSfIJv5TBCvytpMM1Xz0P1JtxVHT8B&theme=dark" />
+    <img src="https://readme-banners.cmourgue.fr/api/render?token=L_Yjzb7DsdNVDj6_ve9xR4veZ6CvhLFlfSdGLk2jNJMrLz6XpiM18EZ3TboTVvnIdVOSfIJv5TBCvytpMM1Xz0P1JtxVHT8B&theme=light" width="100%" alt="toolbox" />
   </picture>
 </a>
 
@@ -85,9 +63,8 @@ A lightweight, Node-free Git tool that keeps a team on the same commit rules.
 
 <a id="activity" href="#activity">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-activity-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-activity-light.svg" />
-    <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-activity-light.svg" width="100%" alt="Activity" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-banners.cmourgue.fr/api/render?token=GrisSEHD8MoSWE6RYprMg2ZvhNa6lk6YEPEsWWPojsbqM1kV4JWe6VfLejxecL0uNgAOCVI3FnRVJMybPs5vGcQtdouYkpk-iWQ&theme=dark" />
+    <img src="https://readme-banners.cmourgue.fr/api/render?token=GrisSEHD8MoSWE6RYprMg2ZvhNa6lk6YEPEsWWPojsbqM1kV4JWe6VfLejxecL0uNgAOCVI3FnRVJMybPs5vGcQtdouYkpk-iWQ&theme=light" width="100%" alt="activity" />
   </picture>
 </a>
 
@@ -150,9 +127,8 @@ A lightweight, Node-free Git tool that keeps a team on the same commit rules.
 
 <a id="lets-connect" href="#lets-connect">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-connect-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-connect-light.svg" />
-    <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/section-connect-light.svg" width="100%" alt="Let's connect" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-banners.cmourgue.fr/api/render?token=iI5V84QZhjg4XqNgtuArexL1FUDXnq3WAsxr7B1QVt3wDA8izOdMAxkyFZNZFWlpjuqEoGW7E35C7WLo-HUyfO_bpPlcMFFcVxE46GWhRfA&theme=dark" />
+    <img src="https://readme-banners.cmourgue.fr/api/render?token=iI5V84QZhjg4XqNgtuArexL1FUDXnq3WAsxr7B1QVt3wDA8izOdMAxkyFZNZFWlpjuqEoGW7E35C7WLo-HUyfO_bpPlcMFFcVxE46GWhRfA&theme=light" width="100%" alt="lets-connect" />
   </picture>
 </a>
 
@@ -163,9 +139,8 @@ Have an interesting project, idea or technology to discuss?
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/footer-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/footer-light.svg" />
-  <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/footer-light.svg" width="100%" alt="I build systems, not just code. Built with curiosity · Based in France 🇫🇷" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-banners.cmourgue.fr/api/render?token=bkxQXk4RlmOcMFTXona1WNwb1-dSuyQdPRASarGIP7zwoyCHbqzZ&theme=dark" />
+  <img src="https://readme-banners.cmourgue.fr/api/render?token=bkxQXk4RlmOcMFTXona1WNwb1-dSuyQdPRASarGIP7zwoyCHbqzZ&theme=light" width="100%" alt="I build systems, not just code. Built with curiosity · Based in France 🇫🇷" />
 </picture>
 
 <br><br>
