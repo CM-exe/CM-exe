@@ -12,7 +12,7 @@
 
 </div>
 
-## <img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0%3A1E5787%2C25%3A0896E5%2C50%3A58A6FF%2C75%3A0896E5%2C100%3A1E5787&section=header&reversal=false&text=%F0%9F%91%8B+About&textBg=false&fontColor=FFFFFF&fontSize=56&fontAlign=48&fontAlignY=55&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60" alt="👋 About" />
+## <img src="https://capsule-render.vercel.app/api?type=rect&height=32&color=0%3A1E5787%2C30%3A0896E5%2C50%3A58A6FF%2C70%3A0896E5%2C100%3A1E5787&section=header&reversal=false&text=%F0%9F%91%8B+About&textBg=false&fontColor=FFFFFF&fontSize=18&fontAlign=48&fontAlignY=58&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60" alt="👋 About" width="100%" />
 
 <table>
 <tr>
@@ -34,7 +34,7 @@
 </tr>
 </table>
 
-## 🚀 Featured project
+## <img src="https://capsule-render.vercel.app/api?type=rect&height=32&color=0%3A1E5787%2C30%3A0896E5%2C50%3A58A6FF%2C70%3A0896E5%2C100%3A1E5787&section=header&reversal=false&text=%F0%9F%9A%80+Featured+project&textBg=false&fontColor=FFFFFF&fontSize=18&fontAlign=50&fontAlignY=58&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60" alt="🚀 Featured project" width="100%" />
 
 <div align="center">
 
@@ -54,13 +54,13 @@ A lightweight, Node-free Git tool that keeps a team on the same commit rules.
 
 **[Repository](https://github.com/CM-exe/patou)** &nbsp;·&nbsp; **[Documentation](https://cm-exe.github.io/patou)**
 
-## 🛠️ Toolbox
+## <img src="https://capsule-render.vercel.app/api?type=rect&height=32&color=0%3A1E5787%2C30%3A0896E5%2C50%3A58A6FF%2C70%3A0896E5%2C100%3A1E5787&section=header&reversal=false&text=%F0%9F%9B%A0%EF%B8%8F+Toolbox&textBg=false&fontColor=FFFFFF&fontSize=18&fontAlign=49&fontAlignY=58&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60" alt="🛠️ Toolbox" width="100%" />
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=rust,python,ts,docker,linux,git,githubactions&theme=dark" alt="Toolbox" />
 </p>
 
-## 📊 Activity
+## <img src="https://capsule-render.vercel.app/api?type=rect&height=32&color=0%3A1E5787%2C30%3A0896E5%2C50%3A58A6FF%2C70%3A0896E5%2C100%3A1E5787&section=header&reversal=false&text=%F0%9F%93%8A+Activity&textBg=false&fontColor=FFFFFF&fontSize=18&fontAlign=49&fontAlignY=58&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60" alt="📊 Activity" width="100%" />
 
 <div align="center">
 
