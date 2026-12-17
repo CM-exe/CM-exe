@@ -22,7 +22,8 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://readme-banners.cmourgue.fr/api/render?token=4vmmnbo8Ud2xKyQ8fabI9zQebUpd7nyrKWWiKfG-OVLBJRXgGLHGof_AQGKyzBmi_g5K4rqWmx4vWajbim3UuOIWpDdM39pxIAgXafOjqZk7TShoLFHlVinA4uVvVD1y0uOUOGvLfEiZvPw6QBg71Jto3ixfZSnKSmLqpkVh4jlOfb4b8XGyK-kza9lrm354QNsBkj6i-GN7IlUozsSmKulksagv4xHYwszSxB5MnGuso4fDIQV31C43AN5wF0-NYRFAKF45n6b9AmncaBlfwGf07d2R2Y2xhANBmFCTLOLrSb75T74hbLFI2RXCi5PQ9L0u0zr9ebFQlmsVQY74BDWDENyEgAxOCwuqTs3ejyWlLQCf-XZzP4oM_APYSkLmTUsRS-3qBjmYLd6kY2q_ipIyCKHkrwrlC5PX5wRLqTkxCKJqvKn0Ew0eCINk-dySosEOLxsdkRWbcwNdrIrK3_OPTPCLEXezao1l1-qIv5niqh5pGH3ztQXcK5sILkMCIeaKmkY3GxRDcXuZW6vPPo4TOLAZBXo_LtjnfV7wZ3HWofjZM88aZHXOYoUzv-b4waGPU0pVF3Jf7HsnxapMwIufm2o_NAPBNYza4IhQxNJROdtj2tgPmYd2d0rdVjwMpkgJmwhGZq-5yair6UO6objbQtCpVIUm0O1VMJIUVargaCU&theme=dark" />
-  <img src="https://readme-banners.cmourgue.fr/api/render?token=4vmmnbo8Ud2xKyQ8fabI9zQebUpd7nyrKWWiKfG-OVLBJRXgGLHGof_AQGKyzBmi_g5K4rqWmx4vWajbim3UuOIWpDdM39pxIAgXafOjqZk7TShoLFHlVinA4uVvVD1y0uOUOGvLfEiZvPw6QBg71Jto3ixfZSnKSmLqpkVh4jlOfb4b8XGyK-kza9lrm354QNsBkj6i-GN7IlUozsSmKulksagv4xHYwszSxB5MnGuso4fDIQV31C43AN5wF0-NYRFAKF45n6b9AmncaBlfwGf07d2R2Y2xhANBmFCTLOLrSb75T74hbLFI2RXCi5PQ9L0u0zr9ebFQlmsVQY74BDWDENyEgAxOCwuqTs3ejyWlLQCf-XZzP4oM_APYSkLmTUsRS-3qBjmYLd6kY2q_ipIyCKHkrwrlC5PX5wRLqTkxCKJqvKn0Ew0eCINk-dySosEOLxsdkRWbcwNdrIrK3_OPTPCLEXezao1l1-qIv5niqh5pGH3ztQXcK5sILkMCIeaKmkY3GxRDcXuZW6vPPo4TOLAZBXo_LtjnfV7wZ3HWofjZM88aZHXOYoUzv-b4waGPU0pVF3Jf7HsnxapMwIufm2o_NAPBNYza4IhQxNJROdtj2tgPmYd2d0rdVjwMpkgJmwhGZq-5yair6UO6objbQtCpVIUm0O1VMJIUVargaCU&theme=light" alt="layout" />
+  <img src="https://readme-banners.cmourgue.fr/api/render?token=4vmmnbo8Ud2xKyQ8fabI9zQebUpd7nyrKWWiKfG-OVLBJRXgGLHGof_AQGKyzBmi_g5K4rqWmx4vWajbim3UuOIWpDdM39pxIAgXafOjqZk7TShoLFHlVinA4uVvVD1y0uOUOGvLfEiZvPw6QBg71Jto3ixfZSnKSmLqpkVh4jlOfb4b8XGyK-kza9lrm354QNsBkj6i-GN7IlUozsSmKulksagv4xHYwszSxB5MnGuso4fDIQV31C43AN5wF0-NYRFAKF45n6b9AmncaBlfwGf07d2R2Y2xhANBmFCTLOLrSb75T74hbLFI2RXCi5PQ9L0u0zr9ebFQlmsVQY74BDWDENyEgAxOCwuqTs3ejyWlLQCf-XZzP4oM_APYSkLmTUsRS-3qBjmYLd6kY2q_ipIyCKHkrwrlC5PX5wRLqTkxCKJqvKn0Ew0eCINk-dySosEOLxsdkRWbcwNdrIrK3_OPTPCLEXezao1l1-qIv5niqh5pGH3ztQXcK5sILkMCIeaKmkY3GxRDcXuZW6vPPo4TOLAZBXo_LtjnfV7wZ3HWofjZM88aZHXOYoUzv-b4waGPU0pVF3Jf7HsnxapMwIufm2o_NAPBNYza4IhQxNJROdtj2tgPmYd2d0rdVjwMpkgJmwhGZq-5yair6UO6objbQtCpVIUm0O1VMJIUVargaCU&theme=light"
+  width="100%" alt="about-section-content" />
 </picture>
 
 <a id="featured-projects" href="#featured-projects">
@@ -34,21 +35,16 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/CM-exe/patou/main/assets/logo-patou.png" width="160" alt="patou logo" />
+  <a href="https://github.com/CM-exe/patou">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-banners.cmourgue.fr/api/render?token=nb0XfjOdo7Ifo2upu0rm2hGdcaBmqneO2trh3ov3SdDalQ2wu8JBDRTVbyO3P6YRsbXVSNHnK9JYwopQ6ZeJubkqy84jbU70tt-MRh3y7i0uK2dLYBrcyamTrrC713eYEkJKdhsI2pR8k7nNLpr--zOkx_03QM1fovT1CDD-0Wztq_QV8tjcsp8nvE_g7CvEMuZAff3Wak_E6ksHYj3I2JqJFakxvUwnhegeB-Ns01eaKjqWmr0qGrITXLz7o_xDK0Lt4Me5WJjm9aj3JzMYPDpcRNQyyCvBuAXxDLkDBRXzsntaMdfCMMdgYpjByggCmZttkWqVxKSIBBisDtHs1GVRQQ7KrarL7YaTwXvVq5WwEppCMxk3Pkz7TAGVnbgwOsrCryavzTYhUvaQYiQBBFcVwkv6_uwXWgq_3ru-58rRggUIMrLQN9aUWUU-fbXiXJGqSfCwG32LbBsRJbBQhLX8Ax9Zw7g0tw5UB-9HkQbBe78EhwOncgk7KFuquWlC9tyZoYwpzYBjRRtFQAqWU_G2ITcGVZFdQMcIN46d5NmYaDSrW0NNVbPie-rdUqEBdYbZx3zyqyYgXEOrFA4-tIof10G8Hscmpo_4prTJQx0&theme=dark" />
+      <img src="https://readme-banners.cmourgue.fr/api/render?token=nb0XfjOdo7Ifo2upu0rm2hGdcaBmqneO2trh3ov3SdDalQ2wu8JBDRTVbyO3P6YRsbXVSNHnK9JYwopQ6ZeJubkqy84jbU70tt-MRh3y7i0uK2dLYBrcyamTrrC713eYEkJKdhsI2pR8k7nNLpr--zOkx_03QM1fovT1CDD-0Wztq_QV8tjcsp8nvE_g7CvEMuZAff3Wak_E6ksHYj3I2JqJFakxvUwnhegeB-Ns01eaKjqWmr0qGrITXLz7o_xDK0Lt4Me5WJjm9aj3JzMYPDpcRNQyyCvBuAXxDLkDBRXzsntaMdfCMMdgYpjByggCmZttkWqVxKSIBBisDtHs1GVRQQ7KrarL7YaTwXvVq5WwEppCMxk3Pkz7TAGVnbgwOsrCryavzTYhUvaQYiQBBFcVwkv6_uwXWgq_3ru-58rRggUIMrLQN9aUWUU-fbXiXJGqSfCwG32LbBsRJbBQhLX8Ax9Zw7g0tw5UB-9HkQbBe78EhwOncgk7KFuquWlC9tyZoYwpzYBjRRtFQAqWU_G2ITcGVZFdQMcIN46d5NmYaDSrW0NNVbPie-rdUqEBdYbZx3zyqyYgXEOrFA4-tIof10G8Hscmpo_4prTJQx0&theme=light" width="60%" alt="patou-project" />
+    </picture>
+  </a>
 
-### [patou](https://github.com/CM-exe/patou)
-
-![Rust](https://img.shields.io/badge/Rust-b7410e?style=flat-square&logo=rust&logoColor=white) ![License](https://img.shields.io/badge/License-MIT-1a7f37?style=flat-square)
+  [![Repository](https://readme-banners.cmourgue.fr/api/render?token=3lC7oTz1BX516ca_A55M-02_Y5KyTMFyjRkXWadZ3bA8ZaC-YqYbAnsroaRGqev8KHpjibvODPJOggDJ6TTgu9Tq1x_jYGE&theme=auto)](https://github.com/CM-exe/patou) &nbsp; [![Documentation](https://readme-banners.cmourgue.fr/api/render?token=Z31duuxY_SghB-_XkN8s3dYGLM83Ov_ucobpeCcBFCKSTlLCOBeRTDsfx2bblNDO5wsROlfuyZitG3G-H5VkFBRldooNwjAA2K5NW1Q&theme=auto)](https://cm-exe.github.io/patou)
 
 </div>
-
-A lightweight, Node-free Git tool that keeps a team on the same commit rules.
-
-- Rules live in the repository and are versioned with the code
-- Runs checks automatically through Git hooks
-- Ships as a standalone, cross-platform executable
-
-**[Repository](https://github.com/CM-exe/patou)** &nbsp;·&nbsp; **[Documentation](https://cm-exe.github.io/patou)**
 
 <a id="toolbox" href="#toolbox">
   <picture>
@@ -57,9 +53,12 @@ A lightweight, Node-free Git tool that keeps a team on the same commit rules.
   </picture>
 </a>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=rust,python,ts,docker,linux,git,githubactions&theme=dark" alt="Toolbox" />
-</p>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-banners.cmourgue.fr/api/render?token=WTDKo9EyzU3LzsoQCkU1BeYxvwe-D5Z9MoX-eZe2lg-s0qtXQM-Bpr1U9-N18pBPAn4MSezADnI875NAMzbTEwh3X0zY7MWEk0L3hI-Sj7UEEccCtP3UeUNjv_d1XP94TM5f_lK0Tqeky4w3OfsPH1lThUQWObbqQUVt66OJ2tuxogxifTDAY8OxXz_8VevYstA0cut3IXyecMxdI4fReCmGaUlPo2W4taL1SW3Ltk1ixeavpUvMFDk2Dw1N6_GllA&theme=dark" />
+    <img src="https://readme-banners.cmourgue.fr/api/render?token=WTDKo9EyzU3LzsoQCkU1BeYxvwe-D5Z9MoX-eZe2lg-s0qtXQM-Bpr1U9-N18pBPAn4MSezADnI875NAMzbTEwh3X0zY7MWEk0L3hI-Sj7UEEccCtP3UeUNjv_d1XP94TM5f_lK0Tqeky4w3OfsPH1lThUQWObbqQUVt66OJ2tuxogxifTDAY8OxXz_8VevYstA0cut3IXyecMxdI4fReCmGaUlPo2W4taL1SW3Ltk1ixeavpUvMFDk2Dw1N6_GllA&theme=light" width="50%" alt="tools" />
+  </picture>
+</div>
 
 <a id="activity" href="#activity">
   <picture>
@@ -143,7 +142,7 @@ Have an interesting project, idea or technology to discuss?
   <img src="https://readme-banners.cmourgue.fr/api/render?token=bkxQXk4RlmOcMFTXona1WNwb1-dSuyQdPRASarGIP7zwoyCHbqzZ&theme=light" width="100%" alt="I build systems, not just code. Built with curiosity · Based in France 🇫🇷" />
 </picture>
 
-<br>
+<br><br>
 
 <img src="https://komarev.com/ghpvc/?username=CM-exe&style=flat&color=2563EB&label=profile+views" alt="Profile views" />
 
