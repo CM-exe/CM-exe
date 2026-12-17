@@ -153,6 +153,7 @@ def recolor():
         swap[wall] = THEMES[theme]["wall"]
         text = re.sub("|".join(swap), lambda m: swap[m.group()], text)
         save("pacman", theme, text)
+        path.unlink() # remove the original file so that the action doesn't upload it
 
 
 def main():
