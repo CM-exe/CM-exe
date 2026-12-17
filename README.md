@@ -1,15 +1,14 @@
 <div align="center">
 
 <a id="header" href="#header">
-  <picture> 
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/header-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/header-light.svg" />
-    <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/assets/header-light.svg" width="100%" alt="CM-exe: I build systems, not just code. CS Engineering, AI, Automation." />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-banners.cmourgue.fr/api/render?token=wcokoUbQrpj0PsfDMRjnQ1L9IectUuoDEtYKciqskT9S6rcWZLX5&theme=dark" />
+    <img src="https://readme-banners.cmourgue.fr/api/render?token=wcokoUbQrpj0PsfDMRjnQ1L9IectUuoDEtYKciqskT9S6rcWZLX5&theme=light" width="100%" alt="CM-exe: I build systems, not just code. CS Engineering, AI, Automation." />
   </picture>
 </a>
 
-[![Website](https://img.shields.io/badge/Website-cmourgue.fr-0969da?style=for-the-badge)](https://cmourgue.fr)
-[![Tech stack](https://img.shields.io/badge/Tech_stack-see_all-8250df?style=for-the-badge)](https://cmourgue.fr/about?tab=bonus_technos)
+[![Website](https://readme-banners.cmourgue.fr/api/render?token=tscnrOTOstA7Eoncy_T70Lr0tksEAy5o_GXGpAADLqerquhUDwBDQYv3mLT3rZcDWbi3v0hf-Fm_QB-aTJQv3yDobQnNNNpPfJKjFIsNH2DllHiBzYw&theme=auto)](https://cmourgue.fr)
+[![Tech stack](https://readme-banners.cmourgue.fr/api/render?token=iSbELUgX4nVaHCQ21hszw7Dpnnis-bGSzZj2KrDXC8A2sqh6WG6URen84TM1oOixDtKkTacCK2PKYzP_aqxTyfhML6fitX8y-JVxXHvTYvw4ZxFFkg&theme=auto)](https://cmourgue.fr/about?tab=bonus_technos)
 [![GitHub](https://img.shields.io/badge/GitHub-CM--exe-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CM-exe)
 
 </div>
