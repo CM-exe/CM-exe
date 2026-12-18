@@ -147,6 +147,6 @@ Have an interesting project, idea or technology to discuss?
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=CM-exe&style=flat&color=2563EB&label=profile+views" alt="Profile views" />
+![Profile viewq](https://readme-banners.cmourgue.fr/api/render?token=5RjlLflimikYVuhYTgJyW4dvH2Ra3NlKx1WknMrVK1RDqXmwEShiKVvoS1uYvhFHnw&theme=auto)
 
 </div>
