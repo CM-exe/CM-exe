@@ -2,10 +2,10 @@
 
 <a id="header" href="#header">
   <picture>
-    <source media="(max-width: 360px) and (prefers-color-scheme: dark)" srcset="https://readme-banners.cmourgue.fr/api/render?token=wceNWfK5ij1qwKWxfsAOgSjEl3R4Om8mTtYZ6gspfKU8avUJoneE&theme=dark&mobile=1" />
-    <source media="(max-width: 360px)" srcset="https://readme-banners.cmourgue.fr/api/render?token=wceNWfK5ij1qwKWxfsAOgSjEl3R4Om8mTtYZ6gspfKU8avUJoneE&theme=light&mobile=1" />
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-banners.cmourgue.fr/api/render?token=wceNWfK5ij1qwKWxfsAOgSjEl3R4Om8mTtYZ6gspfKU8avUJoneE&theme=dark" />
-    <img src="https://readme-banners.cmourgue.fr/api/render?token=wceNWfK5ij1qwKWxfsAOgSjEl3R4Om8mTtYZ6gspfKU8avUJoneE&theme=light" width="100%" alt="CM-exe: I build systems, not just code. CS Engineering, AI, Automation." />
+    <source media="(max-width: 480px) and (prefers-color-scheme:dark)" srcset="https://readme-banners.cmourgue.fr/api/render?token=n4_M3BZj5tZpIwFTxIMjes7qV11BCNCctpQcaqsoBttxiiExRatV&theme=dark&mobile=1" />
+    <source media="(max-width: 480px)" srcset="https://readme-banners.cmourgue.fr/api/render?token=n4_M3BZj5tZpIwFTxIMjes7qV11BCNCctpQcaqsoBttxiiExRatV&theme=light&mobile=1" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-banners.cmourgue.fr/api/render?token=n4_M3BZj5tZpIwFTxIMjes7qV11BCNCctpQcaqsoBttxiiExRatV&theme=dark" />
+    <img src="https://readme-banners.cmourgue.fr/api/render?token=n4_M3BZj5tZpIwFTxIMjes7qV11BCNCctpQcaqsoBttxiiExRatV&theme=light" width="100%" alt="CM-exe: I build systems, not just code. CS Engineering, AI, Automation." />
   </picture>
 </a>
 
