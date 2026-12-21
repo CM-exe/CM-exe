@@ -88,14 +88,10 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/stats-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/stats-light.svg" />
-  <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/stats-light.svg" width="49%" alt="GitHub stats" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/languages-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/languages-light.svg" />
-  <img src="https://raw.githubusercontent.com/CM-exe/CM-exe/main/.github/images/themed/languages-light.svg" width="49%" alt="Top languages" />
+  <source media="(max-width: 480px) and (prefers-color-scheme: dark)" srcset="https://readme-banners.cmourgue.fr/api/render?token=Q5TNEXGp8iZZ5eEj_eiPpmGlD_fSfpZ9Q13dylPYK2gZTzjSqdEWb7yqSJTeBL0BTSQYVgQ5nbvrexltmUkb0lRfvk7bYbmPFFuOJDpa_uWBi5mJHceqwAYMnH58kPtGXewedywctc1epv595zVQJ_S9Nc6D6i07x2lV5kGdgyHQddv3Q6ZeDsdYFo19h3knFDxZAx-PBKmXxVyiCp8Axr2WdZeHSyaJiGPovbQEsHZWaKnAeqZM_7BiA2NRI6u9KQvt6mqppEPjrCKQErKBRMBXHRFt6cvtxzGd__sVdgKSpcNr_pEB6TIkvxk-mrdglB3k5T31lzCbgop0CAInJ10hKNIvhXqcWMtHfC9C0Q1xzFonEn5GOt7DXiWPwF3kOOW-5vVczXW-CNZZND4COp-rnVebIf6LJz6DiDrgbs5-uLv_k5Mmk75vCUCnnZsyHmTDIMnaUK6c0EaB4wo_8UM1M1s2R-HORqbc0VF0XFEEBOg9yaHtyxYThtrRH9WOY3DSbtH81dTu8OLU6FU8wYOWodl4MhMF8-_NfZfjRskFnX5KnTsRMcFY7Cpvf8dCqRsR1PxQlTODi7aqKmQuL95f6gS0pesPO4uoYQNSdyG9g1EfEU0&theme=dark&mobile=1" />
+  <source media="(max-width: 480px)" srcset="https://readme-banners.cmourgue.fr/api/render?token=Q5TNEXGp8iZZ5eEj_eiPpmGlD_fSfpZ9Q13dylPYK2gZTzjSqdEWb7yqSJTeBL0BTSQYVgQ5nbvrexltmUkb0lRfvk7bYbmPFFuOJDpa_uWBi5mJHceqwAYMnH58kPtGXewedywctc1epv595zVQJ_S9Nc6D6i07x2lV5kGdgyHQddv3Q6ZeDsdYFo19h3knFDxZAx-PBKmXxVyiCp8Axr2WdZeHSyaJiGPovbQEsHZWaKnAeqZM_7BiA2NRI6u9KQvt6mqppEPjrCKQErKBRMBXHRFt6cvtxzGd__sVdgKSpcNr_pEB6TIkvxk-mrdglB3k5T31lzCbgop0CAInJ10hKNIvhXqcWMtHfC9C0Q1xzFonEn5GOt7DXiWPwF3kOOW-5vVczXW-CNZZND4COp-rnVebIf6LJz6DiDrgbs5-uLv_k5Mmk75vCUCnnZsyHmTDIMnaUK6c0EaB4wo_8UM1M1s2R-HORqbc0VF0XFEEBOg9yaHtyxYThtrRH9WOY3DSbtH81dTu8OLU6FU8wYOWodl4MhMF8-_NfZfjRskFnX5KnTsRMcFY7Cpvf8dCqRsR1PxQlTODi7aqKmQuL95f6gS0pesPO4uoYQNSdyG9g1EfEU0&theme=light&mobile=1" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-banners.cmourgue.fr/api/render?token=Q5TNEXGp8iZZ5eEj_eiPpmGlD_fSfpZ9Q13dylPYK2gZTzjSqdEWb7yqSJTeBL0BTSQYVgQ5nbvrexltmUkb0lRfvk7bYbmPFFuOJDpa_uWBi5mJHceqwAYMnH58kPtGXewedywctc1epv595zVQJ_S9Nc6D6i07x2lV5kGdgyHQddv3Q6ZeDsdYFo19h3knFDxZAx-PBKmXxVyiCp8Axr2WdZeHSyaJiGPovbQEsHZWaKnAeqZM_7BiA2NRI6u9KQvt6mqppEPjrCKQErKBRMBXHRFt6cvtxzGd__sVdgKSpcNr_pEB6TIkvxk-mrdglB3k5T31lzCbgop0CAInJ10hKNIvhXqcWMtHfC9C0Q1xzFonEn5GOt7DXiWPwF3kOOW-5vVczXW-CNZZND4COp-rnVebIf6LJz6DiDrgbs5-uLv_k5Mmk75vCUCnnZsyHmTDIMnaUK6c0EaB4wo_8UM1M1s2R-HORqbc0VF0XFEEBOg9yaHtyxYThtrRH9WOY3DSbtH81dTu8OLU6FU8wYOWodl4MhMF8-_NfZfjRskFnX5KnTsRMcFY7Cpvf8dCqRsR1PxQlTODi7aqKmQuL95f6gS0pesPO4uoYQNSdyG9g1EfEU0&theme=dark" />
+  <img src="https://readme-banners.cmourgue.fr/api/render?token=Q5TNEXGp8iZZ5eEj_eiPpmGlD_fSfpZ9Q13dylPYK2gZTzjSqdEWb7yqSJTeBL0BTSQYVgQ5nbvrexltmUkb0lRfvk7bYbmPFFuOJDpa_uWBi5mJHceqwAYMnH58kPtGXewedywctc1epv595zVQJ_S9Nc6D6i07x2lV5kGdgyHQddv3Q6ZeDsdYFo19h3knFDxZAx-PBKmXxVyiCp8Axr2WdZeHSyaJiGPovbQEsHZWaKnAeqZM_7BiA2NRI6u9KQvt6mqppEPjrCKQErKBRMBXHRFt6cvtxzGd__sVdgKSpcNr_pEB6TIkvxk-mrdglB3k5T31lzCbgop0CAInJ10hKNIvhXqcWMtHfC9C0Q1xzFonEn5GOt7DXiWPwF3kOOW-5vVczXW-CNZZND4COp-rnVebIf6LJz6DiDrgbs5-uLv_k5Mmk75vCUCnnZsyHmTDIMnaUK6c0EaB4wo_8UM1M1s2R-HORqbc0VF0XFEEBOg9yaHtyxYThtrRH9WOY3DSbtH81dTu8OLU6FU8wYOWodl4MhMF8-_NfZfjRskFnX5KnTsRMcFY7Cpvf8dCqRsR1PxQlTODi7aqKmQuL95f6gS0pesPO4uoYQNSdyG9g1EfEU0&theme=light" width="100%" alt="github-stats&top-languages" />
 </picture>
 
 <picture>
@@ -144,8 +140,10 @@
 
 <a id="lets-connect" href="#lets-connect">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-banners.cmourgue.fr/api/render?token=iI5V84QZhjg4XqNgtuArexL1FUDXnq3WAsxr7B1QVt3wDA8izOdMAxkyFZNZFWlpjuqEoGW7E35C7WLo-HUyfO_bpPlcMFFcVxE46GWhRfA&theme=dark" />
-    <img src="https://readme-banners.cmourgue.fr/api/render?token=iI5V84QZhjg4XqNgtuArexL1FUDXnq3WAsxr7B1QVt3wDA8izOdMAxkyFZNZFWlpjuqEoGW7E35C7WLo-HUyfO_bpPlcMFFcVxE46GWhRfA&theme=light" width="100%" alt="lets-connect" />
+    <source media="(max-width: 480px) and (prefers-color-scheme: dark)" srcset="https://readme-banners.cmourgue.fr/api/render?token=Q0Jg3FdtRVVonnUTk0yHGqdyjZrdKZPj4a8S2o39uPo5TsvXO2iBdcRWa7_x9468DN1JgzLt84HbhV7V29kJ1Yv1xzwmBCgXh6uAIpMd8lQ&theme=dark&mobile=1" />
+    <source media="(max-width: 480px)" srcset="https://readme-banners.cmourgue.fr/api/render?token=Q0Jg3FdtRVVonnUTk0yHGqdyjZrdKZPj4a8S2o39uPo5TsvXO2iBdcRWa7_x9468DN1JgzLt84HbhV7V29kJ1Yv1xzwmBCgXh6uAIpMd8lQ&theme=light&mobile=1" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-banners.cmourgue.fr/api/render?token=Q0Jg3FdtRVVonnUTk0yHGqdyjZrdKZPj4a8S2o39uPo5TsvXO2iBdcRWa7_x9468DN1JgzLt84HbhV7V29kJ1Yv1xzwmBCgXh6uAIpMd8lQ&theme=dark" />
+    <img src="https://readme-banners.cmourgue.fr/api/render?token=Q0Jg3FdtRVVonnUTk0yHGqdyjZrdKZPj4a8S2o39uPo5TsvXO2iBdcRWa7_x9468DN1JgzLt84HbhV7V29kJ1Yv1xzwmBCgXh6uAIpMd8lQ&theme=light" width="100%" alt="lets-connect" />
   </picture>
 </a>
 
@@ -156,12 +154,14 @@ Have an interesting project, idea or technology to discuss?
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-banners.cmourgue.fr/api/render?token=bkxQXk4RlmOcMFTXona1WNwb1-dSuyQdPRASarGIP7zwoyCHbqzZ&theme=dark" />
-  <img src="https://readme-banners.cmourgue.fr/api/render?token=bkxQXk4RlmOcMFTXona1WNwb1-dSuyQdPRASarGIP7zwoyCHbqzZ&theme=light" width="100%" alt="I build systems, not just code. Built with curiosity · Based in France 🇫🇷" />
+  <source media="(max-width: 480px) and (prefers-color-scheme: dark)" srcset="https://readme-banners.cmourgue.fr/api/render?token=yTaldYo9tliIb78NN82q-PxTTAQy94s5NM2sxc9-y3m3VaX8ZQvv&theme=dark&mobile=1" />
+  <source media="(max-width: 480px)" srcset="https://readme-banners.cmourgue.fr/api/render?token=yTaldYo9tliIb78NN82q-PxTTAQy94s5NM2sxc9-y3m3VaX8ZQvv&theme=light&mobile=1" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-banners.cmourgue.fr/api/render?token=yTaldYo9tliIb78NN82q-PxTTAQy94s5NM2sxc9-y3m3VaX8ZQvv&theme=dark" />
+  <img src="https://readme-banners.cmourgue.fr/api/render?token=yTaldYo9tliIb78NN82q-PxTTAQy94s5NM2sxc9-y3m3VaX8ZQvv&theme=light" width="100%" alt="I build systems, not just code. Built with curiosity · Based in France 🇫🇷" />
 </picture>
 
 <br><br>
 
-![Profile viewq](https://readme-banners.cmourgue.fr/api/render?token=5RjlLflimikYVuhYTgJyW4dvH2Ra3NlKx1WknMrVK1RDqXmwEShiKVvoS1uYvhFHnw&theme=auto)
+![Profile views](https://readme-banners.cmourgue.fr/api/render?token=5RjlLflimikYVuhYTgJyW4dvH2Ra3NlKx1WknMrVK1RDqXmwEShiKVvoS1uYvhFHnw&theme=auto)
 
 </div>
